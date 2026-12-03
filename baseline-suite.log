@@ -1,0 +1,137 @@
+test_digest_is_tagged (test_authenticated_receipt.Domain.test_digest_is_tagged) ... ok
+test_other_context_signature_denied (test_authenticated_receipt.Domain.test_other_context_signature_denied) ... ok
+test_signature_over_unprefixed_body_denied (test_authenticated_receipt.Domain.test_signature_over_unprefixed_body_denied) ... ok
+test_bad_receipt_id_inputs_denied_in_build (test_authenticated_receipt.Genesis.test_bad_receipt_id_inputs_denied_in_build) ... ok
+test_genesis_rules (test_authenticated_receipt.Genesis.test_genesis_rules) ... ok
+test_cross_chain_and_anchor (test_authenticated_receipt.Links.test_cross_chain_and_anchor) ... ok
+test_first_receipt_rules (test_authenticated_receipt.Links.test_first_receipt_rules) ... ok
+test_gap_repeat_fork (test_authenticated_receipt.Links.test_gap_repeat_fork) ... ok
+test_intent_and_reservation_not_reused (test_authenticated_receipt.Links.test_intent_and_reservation_not_reused) ... ok
+test_non_verified_types_denied (test_authenticated_receipt.Links.test_non_verified_types_denied) ... ok
+test_valid_chain (test_authenticated_receipt.Links.test_valid_chain) ... ok
+test_wrong_prior_digest (test_authenticated_receipt.Links.test_wrong_prior_digest) ... ok
+test_algorithm_mismatch_denied (test_authenticated_receipt.PinningAndAlgorithm.test_algorithm_mismatch_denied) ... ok
+test_failing_signature_from_signer_denied_by_self_check (test_authenticated_receipt.PinningAndAlgorithm.test_failing_signature_from_signer_denied_by_self_check) ... ok
+test_non_pin_object_denied (test_authenticated_receipt.PinningAndAlgorithm.test_non_pin_object_denied) ... ok
+test_pin_validation (test_authenticated_receipt.PinningAndAlgorithm.test_pin_validation) ... ok
+test_seq_range_enforced (test_authenticated_receipt.PinningAndAlgorithm.test_seq_range_enforced) ... ok
+test_sign_rejects_mismatched_signer_and_bad_inputs (test_authenticated_receipt.PinningAndAlgorithm.test_sign_rejects_mismatched_signer_and_bad_inputs) ... ok
+test_wrong_key_denied (test_authenticated_receipt.PinningAndAlgorithm.test_wrong_key_denied) ... ok
+test_real_roundtrip (test_authenticated_receipt.RealSignerIntegration.test_real_roundtrip) ... ok
+test_canonical_is_deterministic (test_authenticated_receipt.RoundTrip.test_canonical_is_deterministic) ... ok
+test_roundtrip_and_digest (test_authenticated_receipt.RoundTrip.test_roundtrip_and_digest) ... ok
+test_verified_is_immutable_and_unforgeable (test_authenticated_receipt.RoundTrip.test_verified_is_immutable_and_unforgeable) ... ok
+test_every_body_field_mutation_denied (test_authenticated_receipt.Tamper.test_every_body_field_mutation_denied) ... ok
+test_signature_bit_flips_denied (test_authenticated_receipt.Tamper.test_signature_bit_flips_denied) ... ok
+test_signature_length_denied (test_authenticated_receipt.Tamper.test_signature_length_denied) ... ok
+test_bad_types (test_authenticated_receipt.Types.test_bad_types) ... ok
+test_duplicate_keys_denied (test_authenticated_receipt.Types.test_duplicate_keys_denied) ... ok
+test_extra_and_missing_fields (test_authenticated_receipt.Types.test_extra_and_missing_fields) ... ok
+test_float_nan_inf_denied (test_authenticated_receipt.Types.test_float_nan_inf_denied) ... ok
+test_noncanonical_and_bounds (test_authenticated_receipt.Types.test_noncanonical_and_bounds) ... ok
+test_receipt_id_must_be_derived (test_authenticated_receipt.Types.test_receipt_id_must_be_derived) ... ok
+test_cloned_prepared_db_clone_starts_first_original_locks (test_sequence_witness.CryptoGating.test_cloned_prepared_db_clone_starts_first_original_locks) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_cloned_prepared_db_late_clone_locked (test_sequence_witness.CryptoGating.test_cloned_prepared_db_late_clone_locked) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_crypto_exception_locks_without_retry (test_sequence_witness.CryptoGating.test_crypto_exception_locks_without_retry) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_crypto_runs_once (test_sequence_witness.CryptoGating.test_crypto_runs_once) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_forged_and_foreign_permits_denied (test_sequence_witness.CryptoGating.test_forged_and_foreign_permits_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_in_flight_restart_is_locked_never_recrypto (test_sequence_witness.CryptoGating.test_in_flight_restart_is_locked_never_recrypto) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_race_second_client_busy_never_crypto (test_sequence_witness.CryptoGating.test_race_second_client_busy_never_crypto) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_accept_rejects_binding_mismatches_then_accepts_good (test_sequence_witness.InvalidReceipts.test_accept_rejects_binding_mismatches_then_accepts_good) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_commit_before_start_denied (test_sequence_witness.InvalidReceipts.test_commit_before_start_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_witness_rejects_bad_receipts_and_remains_usable (test_sequence_witness.InvalidReceipts.test_witness_rejects_bad_receipts_and_remains_usable) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_begin_takes_no_caller_head (test_sequence_witness.Lifecycle.test_begin_takes_no_caller_head) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_two_receipts_restart_and_witness_head (test_sequence_witness.Lifecycle.test_two_receipts_restart_and_witness_head) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_lost_commit_ack_recovered_after_restart_from_commit_log (test_sequence_witness.LostMessages.test_lost_commit_ack_recovered_after_restart_from_commit_log) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_lost_commit_ack_retry_is_idempotent (test_sequence_witness.LostMessages.test_lost_commit_ack_retry_is_idempotent) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_lost_reserve_ack_resumes_idempotently (test_sequence_witness.LostMessages.test_lost_reserve_ack_resumes_idempotently) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_lost_start_ack_locks_no_reissue (test_sequence_witness.LostMessages.test_lost_start_ack_locks_no_reissue) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_witness_advances_but_local_commit_fails (test_sequence_witness.LostMessages.test_witness_advances_but_local_commit_fails) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_empty_local_db_after_commits (test_sequence_witness.MissingOrRolledBackLocalState.test_empty_local_db_after_commits) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_empty_local_with_witness_pending (test_sequence_witness.MissingOrRolledBackLocalState.test_empty_local_with_witness_pending) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_noncontiguous_local_chain (test_sequence_witness.MissingOrRolledBackLocalState.test_noncontiguous_local_chain) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_older_local_copy_detected (test_sequence_witness.MissingOrRolledBackLocalState.test_older_local_copy_detected) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_lifecycle_with_real_signers (test_sequence_witness.RealSignerIntegration.test_lifecycle_with_real_signers) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_replayed_old_reply_denied (test_sequence_witness.StaleAndForged.test_replayed_old_reply_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_tampered_reply_and_rewritten_request_denied (test_sequence_witness.StaleAndForged.test_tampered_reply_and_rewritten_request_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_unknown_chain_denied_at_preflight (test_sequence_witness.StaleAndForged.test_unknown_chain_denied_at_preflight) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_witness_db_rollback_and_replacement_detected (test_sequence_witness.StaleAndForged.test_witness_db_rollback_and_replacement_detected) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_wrong_key_witness_and_wrong_pin_denied (test_sequence_witness.StaleAndForged.test_wrong_key_witness_and_wrong_pin_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_busy_wrong_reservation_unknown_chain_and_duplicate_create (test_sequence_witness.WitnessProtocol.test_busy_wrong_reservation_unknown_chain_and_duplicate_create) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_commit_replay_idempotent_and_equivocation_denied (test_sequence_witness.WitnessProtocol.test_commit_replay_idempotent_and_equivocation_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_malformed_requests_rejected (test_sequence_witness.WitnessProtocol.test_malformed_requests_rejected) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_reserve_idempotent_never_grants_and_start_once (test_sequence_witness.WitnessProtocol.test_reserve_idempotent_never_grants_and_start_once) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_prepare_has_no_crypto (test_pair_recovery_adapter.TestPairRecoveryAdapter.test_prepare_has_no_crypto) ... ok
+test_real_recovery (test_pair_recovery_adapter.TestPairRecoveryAdapter.test_real_recovery) ... ok
+test_wrong_binding_denied (test_pair_recovery_adapter.TestPairRecoveryAdapter.test_wrong_binding_denied) ... ok
+test_second_run_crypto_denied_accept_count_unchanged (test_sequence_gate_pair_integration.TestSequenceGatePairIntegration.test_second_run_crypto_denied_accept_count_unchanged)
+Second run_crypto on the same permit is denied; no extra accept side-effect. ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_two_packet_chain_and_restart (test_sequence_gate_pair_integration.TestSequenceGatePairIntegration.test_two_packet_chain_and_restart)
+Two payloads, fresh vaults, predecessor chain; restart gate verifies. ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_wrong_reservation_binding_fails_before_head_advance (test_sequence_gate_pair_integration.TestSequenceGatePairIntegration.test_wrong_reservation_binding_fails_before_head_advance)
+Tampered reservation_digest in receipt is refused; witness head stays put. ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+ok
+test_full_lifecycle_signed_receipt (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_full_lifecycle_signed_receipt) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+ok
+test_oversize_request_rejected (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_oversize_request_rejected) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+ok
+test_slow_non_tls_handshake_releases_worker (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_slow_non_tls_handshake_releases_worker)
+Unauthenticated peer stalls; workers=1 slot must release via timeout, ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+ok
+test_truncated_frame_raises_unavailable (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_truncated_frame_raises_unavailable) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+ok
+test_unauthorized_client_denied (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_unauthorized_client_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+rejected unenrolled client pin 33eff908560e9d11
+ok
+test_wrong_hostname_denied (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_wrong_hostname_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+ok
+test_wrong_server_pin_denied (test_sequence_witness_mtls.TestSequenceWitnessMTLS.test_wrong_server_pin_denied) ... LocalReferenceWitness: same-host TEST trust boundary. No remote or independent witness exists; anyone who can write this host's files can reset all state.
+SequenceWitnessService: local reference process only. Not an independent deployment; host administrator controls both sides.
+ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 37.881s
+
+OK

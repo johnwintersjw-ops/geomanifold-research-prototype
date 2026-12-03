@@ -1,0 +1,222 @@
+{
+  "test": "PREPARED clone concurrent START race",
+  "trials": [
+    {
+      "trial": 1,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 2,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 3,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 4,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 5,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 6,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 7,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 8,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 9,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    },
+    {
+      "trial": 10,
+      "winner": "clone",
+      "start_replies": [
+        "STARTED",
+        "DENY"
+      ],
+      "real_openings": 1,
+      "loser_state": "LOCKED",
+      "loser_crypto_calls": 0,
+      "receipt_verified": true,
+      "restart_chain_verified": true,
+      "witness_commits": 1
+    }
+  ],
+  "passed": 10,
+  "source_sha256": {
+    "bound_capture.py": "4a7e6cd7faa4f4bcb0590e674ba7c8e3e37d4c56ff8c9e12933246dd4bf94947",
+    "bound_demo.py": "4f890182dbf21f63f9f313a2bcdb10eab80300fe0255e7684e5ba07fdf511a30",
+    "cascade_timing.py": "c9138d908be6509807a33978557b19a4933d227fc1b2b84fc36aabd3f9d79f80",
+    "chunk_vault.py": "be487c38bc3d3c08893c309eea5b143f156a24030cf41a4d263294ab935aeebd",
+    "document_cascade.py": "72075f4035db471c7d5f9d2278f19edf9d0c4b2183f15dad89010dbc67a89f3f",
+    "durable_state.py": "100624753192d3a1773c2e6d5bc77800926fee336221012cb152e74b91c8d75f",
+    "face_timing.py": "e8ba4bb646355adc4ab20982e2b530cc9d4efa9f7abc72eb55f56d7cd1fc1e4e",
+    "four_holder_release.py": "f863b4fd371d600b29556157c0f393eb6beceebe291566d538fa143cb0426b44",
+    "geomanifold_keyprofile.py": "62a46fde40a634acbde631ed7849677f1370e28df6ce8c538974f264fdf9403f",
+    "geomanifold_layout.py": "2a49debcca6e784edc198327883a34c2798cc3796354a6f2ba397d2b9db86b59",
+    "geomanifold_threshold.py": "3fe0be4af8559379bae30a5eaa638a427982e4d3ef0fbdef16bd50f0e553c307",
+    "geometry3d.py": "f29f168e19c466b93e7523235bd8966d03738c6fa8b2700925e9f30ce38f381e",
+    "live_alignment.py": "a4afc2c3a9cb6f6bf9c3209fb6ebd26f2486e8ebdb5837feca2f7d9c27c388f3",
+    "manifold_mesh.py": "3054d8ad59a01355378973c83e1987ffa56aa92daab856395e2238064f6edb32",
+    "moving_release.py": "12efa154fa5558dbe90d637883fe454d4443d39965ff469bc9ca8d25152ded92",
+    "moving_storage.py": "56ff05b5e23e4d395aaad1da7a62444a525d73e3a95023b497e872aa0d39adee",
+    "offline_credentials.py": "be5d668cae563e9cb4948c61e8009a90c6f98ed172f903d2f44855ae91f1d8f3",
+    "offline_release.py": "e8c735106a2c3beadb61b284f76dd1c2cbd7bc7cfc246dfbe79c7c785820495d",
+    "one_time_pathway.py": "c848d398537b238749b14ca8ec02c4d0574e4aadbbb0cd07f972b72a10272d1e",
+    "pair_bound_capture.py": "8226fee909dec6528cf3b238749f10a1b86d8b2b34d427fd07fdcacc333d4a72",
+    "pair_bound_demo.py": "16df5717c3c683cd54df3322669f342f83aae680b8ea8a732f755a2118636bcd",
+    "pathway_relocation.py": "64252aaa9a510b9b9642d42002e6f4fcab73feb9aeaa9c8b4393624b124c754e",
+    "protocol_types.py": "4d298f115e458f236bb97f8055999a513325269afd9f3cfc24344cdb413a8d63",
+    "quantum_suites.py": "a1f9daccc499358b4658f0191e3a98afef61a50d11e0fbc73cb3116ce58c3851",
+    "route_bound_capture.py": "7d47709e2b4f67a9aa82c5730ad65abb40c440a74ef675e7f50e1830f456f2c6",
+    "run_checks.py": "06d29e77afd25b6c7128befdcc17ab8a21bf66d3bb0a3c86dac1ec6dc75c0a37",
+    "run_full_manifold.py": "b36bfdf1f406792ffdf94934f459934336c506d35db5449a67cdfb4aa476ca39",
+    "run_prototype.py": "d0210d03e79043d4b0d07fe51b4e4da4db92f78a222e9fcd438fb9003c6a918f",
+    "security_primitives.py": "21694e9d080808d8e7d5c410ebaf8f8c3dbc56584c3a25117977754a16f551db",
+    "segment_release.py": "13b9baa4b727adcd96ae1e64e9c3d9a7a5d0106a20ef4fe6b6be68a8e3b17127",
+    "single_flower.py": "8b2bbd8dbd6640987e81f78ec382af9ad95aa4fff7a8f0c16512efc158c251f2",
+    "test_full_cascade_integration.py": "17e5d8e53f7e6d86a61f60a70172bf970c55b69dddf9811ff373df588190276e",
+    "test_moving_cascade.py": "967ab4660919057eeaea4c5bf89597a70c9d4509329e185b0bd3a42628cd187c",
+    "test_one_time_pathway.py": "89ef92ef65ee4b9bc6e39b3db42fdd9513a80c0e349c84f6adc7b189a2ac7611",
+    "trl6_test_support.py": "06d7f8ed60cf3307527ecf542757d5e8d159cd564b0a83b988b4012034bccf73",
+    "witness_service.py": "02e07a9a7e8d34dc949ed89c6e80697acab6697946ae40d99d4ea29d07a95f95",
+    "node_motion\\frames.py": "d64a6e6009af4c811f984282420cccbc2c945b7b67c58dc339df06022d91d125",
+    "node_motion\\geometry.py": "96d2045ea9032f3a7d0f79f2572c52a2183b5797f04d58257763e0263fb1ef8f",
+    "node_motion\\quaternion.py": "809ed772808d6af938d5339574c4c269046b84eb3d7efc0aa93da749b6be5521",
+    "node_motion\\schedule.py": "25ca3deb4103443c393cb3679381944483bb09678e27a90de5b51837b5f3c23b",
+    "node_motion\\__init__.py": "8600bb912221e7c605786ef604279553617c011777d6a14d1b42136ee532f3d2",
+    "prototype3d\\demo_model.py": "a6995b3a333e1e6ff88bf2e2d5ea6819426b300fd6a7df738917cf0b3a785f31",
+    "prototype3d\\export_geometry.py": "b8c42976adf43e48a58121e5f647cee382420ee49be9e7f750d8a8a3ce8179fa",
+    "prototype3d\\live_engine.py": "583681536204e205929a74226a6760bf1d397cf53970bbb763019f7b9276fa7c",
+    "prototype3d\\optical_model.py": "94c9b96bb71e6f3441f041ff01b4e165b9c02975a9e8e47befad39a382e5d43b",
+    "prototype3d\\server.py": "aa3c7d3b27e0439e97f5d059ad0ba5bd58233f0970e764290afb9ecbdc0ad9e8",
+    "prototype3d\\test_demo_model.py": "db51d3f7947ee8c2679ddbefcb543a1ae71ff5150caaa3d8126be81d0d6864ce",
+    "prototype3d\\test_live_engine.py": "fb54639e55756cc72ca7bf97dc29b7a48bedca497bc835f8d7f6f79101a3b8a5",
+    "experimental\\authenticated_sequence_20261203\\authenticated_receipt.py": "92376a98e3ac623326af3bd2275362824a15f3dec8ab861acb2fd7f48c355251",
+    "experimental\\authenticated_sequence_20261203\\pair_recovery_adapter.py": "fa593b1dcb212d3cf5a77413db689ce0e7192d94ec0d7c53b5670beb85f07cd2",
+    "experimental\\authenticated_sequence_20261203\\prototype_demo.py": "debe6eca50f06dbf66ff08ddc92b84da21d82ddf5d544e0243fda1415fb51b41",
+    "experimental\\authenticated_sequence_20261203\\real_signer_fixture.py": "b4e7971a7e071c4053e82425e861ef440c172af33f2931eddd1587930991a61d",
+    "experimental\\authenticated_sequence_20261203\\sequence_witness.py": "df41eae98f4cc68ecc92f9d6217a91575b3365a11a7433d47a30718158b6334e",
+    "experimental\\authenticated_sequence_20261203\\sequence_witness_service.py": "674a9232252fc6263352d6154aeb117dfb528e39eeefd5796917be6a8fbfb59e",
+    "experimental\\authenticated_sequence_20261203\\seq_pair_release.py": "b81d1a40306b9d66fd537136888312fbe375ee088190a173ee1a21445954f8ec",
+    "experimental\\authenticated_sequence_20261203\\test_authenticated_receipt.py": "2d996000d67e52e4696548d66927c7410e34f291c04faf0d6e007e29b147b910",
+    "experimental\\authenticated_sequence_20261203\\test_pair_recovery_adapter.py": "7b55a1743f7ecf32b224235415c93a7634e8435bab1be84cc401067cd0db86a9",
+    "experimental\\authenticated_sequence_20261203\\test_sequence_gate_pair_integration.py": "5e7faaf74cd34ac8526c6e5a981afd4795b6a2c99534c3dddda507bdcc630c85",
+    "experimental\\authenticated_sequence_20261203\\test_sequence_witness.py": "11009cf8608ae749eed6c572455a076e4514020acc78b38761d853e173b1d3ae",
+    "experimental\\authenticated_sequence_20261203\\test_sequence_witness_mtls.py": "7d23b9e329a5a4601366312458a8a105280769f733653bc5c741dac1ffc8bddc"
+  },
+  "scope": "Same-host reference witness, honest durable witness, real ML-DSA-65 and pair recovery, controlled clock, in-process transport. No remote deployment, malicious witness rollback, host memory snapshot, or arbitrary bypass tested. Loser never enters recovery through the gate; no general memory-forensic claim.",
+  "environment": {
+    "python": "3.12.10",
+    "cryptography": "50.0.2",
+    "platform": "Windows"
+  },
+  "baseline_suite": {
+    "tests": 76,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0
+  },
+  "harness_sha256": "1176a73c4246c14ced33b978432979202f75c5908093fdbddfb0219cf717065d",
+  "date": "2026-12-03"
+}
