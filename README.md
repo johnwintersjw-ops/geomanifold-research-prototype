@@ -9,6 +9,20 @@ AI-assisted research software, not an independently audited security product.
 
 [Watch the walkthrough and explore the project](https://geomanifold-research-showcase.richlion35.chatgpt.site)
 
+## Quick reproduction
+
+Watch [the 24-second explainer](https://geomanifold-research-showcase.richlion35.chatgpt.site/reproduce), then
+download [reproduce_geomanifold.py](reproduce_geomanifold.py) and run:
+
+```text
+python reproduce_geomanifold.py
+```
+
+Python 3.12+ and internet access are required. This creates a temporary environment,
+installs the pinned dependencies and runs both suites against a fixed, hash-checked
+source snapshot. See [the reviewer guide](REVIEWER_START_HERE.md) for the exact
+scope and how to report results.
+
 ## Download and reproduce
 
 The complete source tree is preserved in
